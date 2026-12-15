@@ -1,0 +1,6 @@
+{
+  "name": "SUNFIZZ — Real Fruit Soda",
+  "description": "SUNFIZZ sparkling fruit soda in glass bottles. Real fruit, light fizz, no sugar added.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
